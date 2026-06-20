@@ -39,3 +39,5 @@ Route::middleware(['auth', 'verified'])->group(function () {
 
     // HAPUS BARIS REPORT DI SINI JIKA MASIH ADA
 });
+
+require __DIR__.'/auth.php';
